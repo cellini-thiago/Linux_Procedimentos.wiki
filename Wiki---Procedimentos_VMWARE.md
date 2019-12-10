@@ -6,3 +6,7 @@
 <li>
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/VM-TOOLS---INSTALL">VM-TOOLS - INSTALL<a/>
 </li>
+
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Servidores-com-o-status-%5B-DISCONNECTED-%5D-no-%5B-VMWARE-%5D">Servidores com o status [ DISCONNECTED ] no [ VMWARE ]</a>
+</li>
