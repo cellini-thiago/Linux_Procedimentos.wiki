@@ -1,5 +1,3 @@
-## Wiki - Procedimentos_Linux
-
 > Nessa pagina você contra os procedimentos dos seguinte S.Os - [ **LINUX** ]:
 
 * **LINUX RHEL4 - [ LINUX_SERVER ]**
