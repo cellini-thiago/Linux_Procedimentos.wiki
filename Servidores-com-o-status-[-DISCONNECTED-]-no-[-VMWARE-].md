@@ -4,7 +4,7 @@
 
 * Dentro do [ **VMWARE** ] selecione a aba [ **SUMMARY** ] e verifique o no do [ **HOST** ].
 
-* Em nosso exemplo, usaremos o servidor "server-name.local (disconnected)" e o [ **HOST** ] desse server é o [ **vmware-blade39.local** ].
+* Em nosso exemplo, usaremos o servidor [ **server-name.local (disconnected)** ] e o [ **HOST** ] desse server é o [ **vmware-blade39.local** ].
 
 * Ao identificar o no do [ **HOST** ], logue no mesmo via ssh com o user [ **root** ].
 
