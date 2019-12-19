@@ -15,7 +15,7 @@
 * **LINUX RHEL7 - [ LINUX_SERVER ]**
 
 <li>
-<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Liberar-TCPDUMP-sem-SUDO---%5BRHEL-7%5D"> NOME</a>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Liberar-TCPDUMP-sem-SUDO---%5BRHEL-7%5D"> Liberar TCPDUMP sem SUDO [RHEL 7]</a>
 </li>
 
 ###
