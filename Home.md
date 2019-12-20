@@ -1,6 +1,6 @@
-Welcome to the Linux_Procedimentos wiki!
+### Welcome to the Linux_Procedimentos wiki!
 
-> Nessa pagina você contra os procedimentos dos seguinte S.Os - [ **LINUX** ]:
+> **Nessa pagina você contra os procedimentos dos seguinte S.Os - [ **LINUX** ]:**
 
 * **LINUX RHEL4 - [ LINUX_SERVER ]**
 
@@ -25,3 +25,20 @@ Welcome to the Linux_Procedimentos wiki!
 * **LINUX RHEL8 - [ LINUX_SERVER ]**
 
 ###
+
+
+***
+
+### Welcome to the VmWare_Procedimentos wiki!
+> **Bem vindo ao meu **Wiki**! Segue abaixo procedimentos relacionados a [ **VMWARE** ]**
+
+###
+
+* **VMWARE - [ VIRTUAL_SERVER ]**
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/VM-TOOLS---INSTALL">VM-TOOLS - INSTALL<a/>
+</li>
+
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Servidores-com-o-status-%5B-DISCONNECTED-%5D-no-%5B-VMWARE-%5D">Servidores com o status [ DISCONNECTED ] no [ VMWARE ]</a>
+</li>
