@@ -21,7 +21,7 @@
 </li>
 
 <li>
-<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/BKP_Permiss%C3%B5es_Diretorio-%5BRHEL7%5D> BKP_Permissões_Diretorio [RHEL7]</a>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/BKP_Permiss%C3%B5es_Diretorio-%5BRHEL7%5D"> BKP_Permissões_Diretorio [RHEL7]</a>
 </li>
 
 
