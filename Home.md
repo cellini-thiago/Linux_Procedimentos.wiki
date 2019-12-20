@@ -20,6 +20,11 @@
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Liberar-TCPDUMP-sem-SUDO---%5BRHEL-7%5D"> Liberar TCPDUMP sem SUDO [RHEL 7]</a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/BKP_Permiss%C3%B5es_Diretorio-%5BRHEL7%5D> BKP_Permissões_Diretorio [RHEL7]</a>
+</li>
+
+
 ###
 
 * **LINUX RHEL8 - [ LINUX_SERVER ]**
