@@ -30,9 +30,6 @@
 
 * **LINUX RHEL8 - [ LINUX_SERVER ]**
 
-###
-
-
 ***
 
 ### Welcome to the VmWare_Procedimentos wiki!
