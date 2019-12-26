@@ -6,7 +6,7 @@
 * **LINUX RHEL4 - [ LINUX_SERVER ]**
 
 <li>
-<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/CRIAR-ESTENDER-FILE-SYSTEMS---SERVER-FISICO-%5BRHEL4%5D">CRIAR ESTENDER FILE SYSTEMS SERVER FISICO [RHEL4]</a>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Criar-Estender-File-Systems-Server-Fisico-%5BRHEL4%5D">Criar Estender File Systems Server Fisico [RHEL4]</a>
 </li>
 
 ###
