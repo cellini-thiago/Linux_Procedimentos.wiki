@@ -17,6 +17,10 @@
 
 * **LINUX RHEL6 - [ LINUX_SERVER ]**
 
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Configurando-%5BNFS%5D-no-Linux-%5BRHEL6%5D">Configurando [NFS] no Linux [RHEL6]</a>
+</li>
+
 ###
 
 * **LINUX RHEL7 - [ LINUX_SERVER ]**
