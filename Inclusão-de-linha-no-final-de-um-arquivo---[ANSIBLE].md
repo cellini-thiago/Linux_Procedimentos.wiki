@@ -9,10 +9,10 @@
 #### Exemplo:
 <pre><code>[root@linux ansible]# vim /etc/ansible/hosts
 [cellini]
-SNEVLXA330
-SNEVLXA331
-SNEVLXA332
-SNEVLXA333
-SNEVLXA344</code></pre>
+SERVER_NAME
+SERVER_NAME
+SERVER_NAME
+SERVER_NAME
+SERVER_NAME</code></pre>
 
 Done!
