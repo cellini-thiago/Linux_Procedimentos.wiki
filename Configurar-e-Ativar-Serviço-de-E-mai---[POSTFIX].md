@@ -1,3 +1,8 @@
+> **CONFIGURANDO E ATIVANDO ENVIO DE EMAIL - POSTFIX**
+
+* **VERIFICAR SE O [POSTFIX] ESTÁ INSTALADO NO SERVIDOR:**
+
+
 [root@rhel7~]# rpm -qa | grep -i mail
 mailx-12.5-12.el7_0.x86_64
 
@@ -27,5 +32,28 @@ myhostname = SERVER_NAME.internal.timbrasil.com.br
 
 PÓS PROCEDIMENTO ACIMA, REALIZAR STOP/START NO SERVIÇO DO [POSTFIX]:
 
+[root@rhel7 postfix]# systemctl stOP postfix
+Redirecting to /bin/systemctl stop  postfix.service
+
+[root@rhel7 postfix]# systemctl start postfix
+Redirecting to /bin/systemctl start  postfix.service
+
+[root@rhel7 postfix]# systemctl status postfix
+
+EXECUTAR UM TESTE
+
+[root@rhel7 postfix]# mail [DIGITAR SEU EMAIL PARA TESTE]
+Subject: TESTE
+.
+EOT
+Null message body; hope that's ok
+
+EXECUTE O COMANDO [MAIL]
+
+[root@rhel postfix]# mail
 
 
+VALIDAR SE O EMAIL DE [TESTE] CHEGOU A SUA CAIXA DE ENTRADA.
+CASO SIM, FECHAR O CHAMADO E INFORMAR AO SOLICITANTE A REALIZAR UM TESTE.
+
+Done!
