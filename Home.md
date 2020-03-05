@@ -33,6 +33,10 @@
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/BKP_Permiss%C3%B5es_Diretorio-%5BRHEL7%5D"> BKP_Permissões_Diretorio [RHEL7]</a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Configurar-e-Ativar-Servi%C3%A7o-de-E-mail---%5BPOSTFIX%5D"> Configurar e Ativar Serviço de E mail - POSTFIX - [RHEL 7]</a>
+</li>
+
 
 ###
 
