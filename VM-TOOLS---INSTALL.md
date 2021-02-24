@@ -264,14 +264,14 @@ root     21330     2  0  2018 ?        00:00:00 [vmw_pvscsi_wq_4]</code></pre>
 
 <pre><code>[root@server_name /]# df -hTP
 Filesystem                          Type   Size  Used Avail Use% Mounted on
-/dev/mapper/snelnxu52_vg-root       ext4   4.8G  730M  3.9G  16% /
+/dev/mapper/NAME_vg-root       ext4   4.8G  730M  3.9G  16% /
 tmpfs                               tmpfs   26G  631M   25G   3% /dev/shm
 /dev/sda1                           ext4   488M  106M  358M  23% /boot
-/dev/mapper/snelnxu52_vg-home       ext4   976M  1.8M  923M   1% /home
-/dev/mapper/snelnxu52_vg-opt        ext4   4.8G  426M  4.2G  10% /opt
-/dev/mapper/snelnxu52_vg-tmp        ext4   2.0G  467M  1.4G  26% /tmp
-/dev/mapper/snelnxu52_vg-usr        ext4   4.8G  2.9G  1.8G  63% /usr
-/dev/mapper/snelnxu52_vg-var        ext4   9.8G  1.5G  7.8G  16% /var
+/dev/mapper/NAME_vg-home       ext4   976M  1.8M  923M   1% /home
+/dev/mapper/NAME_vg-opt        ext4   4.8G  426M  4.2G  10% /opt
+/dev/mapper/NAME_vg-tmp        ext4   2.0G  467M  1.4G  26% /tmp
+/dev/mapper/NAME_vg-usr        ext4   4.8G  2.9G  1.8G  63% /usr
+/dev/mapper/NAME_vg-var        ext4   9.8G  1.5G  7.8G  16% /var
 /dev/mapper/u01_vg-u01_lvol         ext4    59G  9.6G   47G  18% /u01
 /dev/mapper/u02_vg-u02_lvol         ext4    30G   18G   11G  63% /u02
 /dev/mapper/orahome_vg-orahome_lvol ext4   9.7G   42M  9.2G   1% /orahome
