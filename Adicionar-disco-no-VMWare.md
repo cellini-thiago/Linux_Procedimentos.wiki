@@ -4,13 +4,13 @@
 
 * **1.1 VCenter existentes**
 
-Tambore: tmb-dc-vcenter01 = 172.21.8.44
+Tambore: HOSTNAME = 00.000.00.00
 
-Glete: glt-dc-vcenter = 172.16.40.60
+Glete: HOSTNAME = 00.000.00.00
 
-Paraiso: Guardiola = 10.0.15.134 (Ambiente Corporativo)
+Paraiso: HOSTNAME = 00.000.00.00 (Ambiente Corporativo)
 
-Maquina FTP = infra-ftpIp = 172.16.10.44
+Maquina FTP = HOSTNAME = 00.000.00.00
 
 * **1.2 Login**
 
