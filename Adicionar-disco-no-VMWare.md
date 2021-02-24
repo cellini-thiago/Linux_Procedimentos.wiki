@@ -58,18 +58,18 @@ Realize o Login na maquina como root execute os seguintes comandos:
 
 * **Ira reler a controladora SCSI para ver os novos discos**
 
-<pre><code>fdisk -l > /tmp/old</code></pre>
-<pre><code>cat /proc/partitions > /tmp/old_partitions</code></pre>
+<pre><code>[tjcellini@archlinux ~]$ fdisk -l > /tmp/old</code></pre>
+<pre><code>[tjcellini@archlinux ~]$ cat /proc/partitions > /tmp/old_partitions</code></pre>
 
 #### POS COMANDOS ACIMA, ADICIONAR DISCO NO VMWARE
 
 #### AO ADICIONAR DISCO NO VMWARE, EXECUTE O COMANDO ABAIXO NO SERVIDOR VIA TERMINAL:
 
-<pre><code>find /sys -type f -name scan | grep host | while read valor; do echo "- - -" >  $valor; done</code></pre>
-<pre><code>fdisk -l > /tmp/new</code></pre>
-<pre><code>cat /proc/partitions > /tmp/new_partitions</code></pre>
-<pre><code>diff /tmp/new /tmp/old</code></pre>
-<pre><code>diff /tmp/old_partitions /tmp/new_partitions</code></pre>
+<pre><code>[tjcellini@archlinux ~]$ find /sys -type f -name scan | grep host | while read valor; do echo "- - -" >  $valor; done</code></pre>
+<pre><code>[tjcellini@archlinux ~]$ fdisk -l > /tmp/new</code></pre>
+<pre><code>[tjcellini@archlinux ~]$ cat /proc/partitions > /tmp/new_partitions</code></pre>
+<pre><code>[tjcellini@archlinux ~]$ diff /tmp/new /tmp/old</code></pre>
+<pre><code>[tjcellini@archlinux ~]$ diff /tmp/old_partitions /tmp/new_partitions</code></pre>
 
 #### OUTRO METODO DE VERIFICAR SE UM /dev/sdX ESTA EM USO OU NAO:
 
