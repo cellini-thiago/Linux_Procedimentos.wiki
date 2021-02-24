@@ -21,6 +21,10 @@
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Configurando-%5BNFS%5D-no-Linux-%5BRHEL6%5D">Configurando [NFS] no Linux [RHEL6]</a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Configura%C3%A7%C3%B5es-SENDMAIL-&-POSTFIX">Configurações SENDMAIL & POSTFIX [RHEL6] </a>
+</li>
+
 ###
 
 * **LINUX RHEL7 - [ LINUX_SERVER ]**
