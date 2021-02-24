@@ -41,6 +41,10 @@
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Configurar-e-Ativar-Servi%C3%A7o-de-E-mail---%5BPOSTFIX%5D"> Configurar e Ativar Serviço de E mail - POSTFIX - [RHEL 7]</a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Adicionar-disco-no-VMWare">Adicionar disco no VMWare [RHEL7] </a>
+</li>
+
 
 ###
 
