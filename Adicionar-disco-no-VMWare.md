@@ -73,8 +73,8 @@ Realize o Login na maquina como root execute os seguintes comandos:
 
 #### OUTRO METODO DE VERIFICAR SE UM /dev/sdX ESTA EM USO OU NAO:
 
-<pre><code>lsof |grep sdX</code></pre>
-<pre><code>dd if=/dev/sdX bs=1b count=2 | od -t x1z</code></pre>
+<pre><code>[tjcellini@archlinux ~]$ lsof |grep sdX</code></pre>
+<pre><code>[tjcellini@archlinux ~]$ dd if=/dev/sdX bs=1b count=2 | od -t x1z</code></pre>
 
 
 * **1.6 Alterando a LVM**
