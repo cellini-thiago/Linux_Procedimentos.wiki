@@ -10,7 +10,7 @@
 
 * **REDUZIR A AREA DE SWAP DE 4GB PARA 2GB:**
 
-<pre><code># swapoff /dev/mapper/snelnxb665_vg-swap
+<pre><code># swapoff /dev/mapper/NAME_vg-swap
 # fsck -f /dev/mapper/NAME_vg-swap
 # resize2fs /dev/mapper/NAME_vg-swap 2G
 # lvreduce -L 2G /dev/mapper/NAME_vg-swap
