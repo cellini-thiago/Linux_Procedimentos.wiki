@@ -45,6 +45,10 @@
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Criando-Usu%C3%A1rios-no-Linux-com-UID">Criando Usuários no Linux com UID [RHEL6] </a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Backup-Permiss%C3%B5es-Diretorio">Backup Permissões Diretorio [RHEL6] </a>
+</li>
+
 ###
 
 * **LINUX RHEL7 - [ LINUX_SERVER ]**
