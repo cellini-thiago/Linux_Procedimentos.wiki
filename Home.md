@@ -33,6 +33,10 @@
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/HugePages---Change">HugePages - Change [RHEL6] </a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Reduzir-Tamanho-de-um-File-System">Reduzir Tamanho de um File System [RHEL6] </a>
+</li>
+
 ###
 
 * **LINUX RHEL7 - [ LINUX_SERVER ]**
