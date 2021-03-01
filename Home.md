@@ -25,6 +25,10 @@
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Configura%C3%A7%C3%B5es-SENDMAIL-&-POSTFIX">Configurações SENDMAIL & POSTFIX [RHEL6] </a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Fix-rpmdb-Thread-died-in-Berkeley-DB-library">Fix rpmdb Thread died in Berkeley DB library [RHEL6] </a>
+</li>
+
 ###
 
 * **LINUX RHEL7 - [ LINUX_SERVER ]**
