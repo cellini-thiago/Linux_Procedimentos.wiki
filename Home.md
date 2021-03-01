@@ -73,6 +73,10 @@
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Adicionar-disco-no-VMWare">Adicionar disco no VMWare [RHEL7] </a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Como-configurar-MTU-da-placa-de-rede-no-Linux">Como configurar MTU da placa de rede no Linux [RHEL7] </a>
+</li>
+
 
 ###
 
