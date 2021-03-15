@@ -45,3 +45,14 @@ USERCTL=no</code></pre>
 [tjcellini@srv-prd-centos-00 /etc/sysconfig/network-scripts]$</code></pre>
 
 Done! IP Secundário incluso com êxito no servidor.
+
+
+***
+#### CASO SEJA NECESSÁRIO REMOVER O IP SECUNDÁRIO DO SERVIDOR, DESATIVAR A INTERFACE DE REDE SECUNDÁRIA:
+
+<pre><code>[tjcellini@srv-prd-centos-00 /etc/sysconfig/network-scripts]$ sudo ifdown ifcfg-ens33:1
+[tjcellini@srv-prd-centos-00 ~]$ ip a | grep -i ens33
+2: ens33: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP group default qlen 1000
+    inet 192.168.15.187/24 brd 192.168.15.255 scope global noprefixroute ens33</code></pre>
+
+Done!
