@@ -44,4 +44,4 @@ USERCTL=no</code></pre>
     inet 192.168.15.188/24 brd 192.168.15.255 scope global secondary ens33:1
 [tjcellini@srv-prd-centos-00 /etc/sysconfig/network-scripts]$</code></pre>
 
-Done! IP Secundário incluso no servidor com êxito.
+Done! IP Secundário incluso com êxito no servidor.
