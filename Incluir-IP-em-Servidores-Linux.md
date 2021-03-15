@@ -29,7 +29,7 @@ IPADDR=IP A SER ADICIONADO
 NETMASK=MASCARA
 USERCTL=no</code></pre>
 
-* **Após incluir configuração no arquivo acima, iniciar a interface de rede secundária**
+* **Após incluir configurações no arquivo acima, iniciar a interface de rede secundária**
 
 ### OBSERVAÇÃO! NÃO É NECESSÁRIO REINICIAR A INTERFACE DE REDE DOO SERVIDOR.
 
