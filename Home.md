@@ -89,6 +89,10 @@
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Disabling-Transparent-HugePages">Disabling Transparent HugePages [RHEL7] </a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Liste-os-conte%C3%BAdos-de-um-arquivo-.tar.gz">Liste os conteúdos de um arquivo .tar.gz [RHEL7] </a>
+</li>
+
 
 ###
 
