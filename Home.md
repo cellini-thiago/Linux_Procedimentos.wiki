@@ -1,6 +1,6 @@
 ### Welcome to the Linux_Procedimentos wiki!
 > **Nessa pagina você contra procedimentos dos seguinte S.Os - [ **LINUX-RHEL, VMWARE & ANSIBLE** ]:**
-
+>
 > **Bem vindo ao meu **Wiki**! Segue abaixo procedimentos relacionados a [ **LINUX** ]**
 
 * **LINUX RHEL4 - [ LINUX_SERVER ]**
