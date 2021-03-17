@@ -85,6 +85,10 @@
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Incluir-IP-em-Servidores-Linux">Incluir IP em Servidores Linux [RHEL7] </a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Disabling-Transparent-HugePages">Disabling Transparent HugePages [RHEL7] </a>
+</li>
+
 
 ###
 
