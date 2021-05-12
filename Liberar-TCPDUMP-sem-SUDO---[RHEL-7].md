@@ -12,6 +12,6 @@ ll $(which tcpdump)
 setcap cap_net_raw,cap_net_admin=eip $(which tcpdump)
 getcap $(which tcpdump)
 ln -s $(which tcpdump) /usr/local/bin/tcpdump
-usermod -G tcpdump [USER_NAME]</code></pre>
+usermod -aG tcpdump [USER_NAME]</code></pre>
 
 Done!
