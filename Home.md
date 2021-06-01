@@ -104,6 +104,15 @@
 
 ***
 
+### Welcome to the Storage's_Procedimentos wiki!
+> **Bem vindo ao meu **Wiki**! Segue abaixo procedimentos relacionados a [ **STORAGE'S-POWERPATH / MULTIPATH** ]**
+
+* **STORAGE - [ POWERPATH ]**
+
+* **STORAGE - [ MULTIPATH ]**
+
+***
+
 ### Welcome to the VmWare_Procedimentos wiki!
 > **Bem vindo ao meu **Wiki**! Segue abaixo procedimentos relacionados a [ **VMWARE** ]**
 
@@ -122,10 +131,6 @@
 
 ### Welcome to the Ansible_Procedimentos wiki!
 > **Bem vindo ao meu **Wiki**! Segue abaixo procedimentos relacionados a [ **ANSIBLE** ]**
-
-###
-
-* **STORAGE- [ POWERPATH ]**
 
 ###
 
