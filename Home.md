@@ -108,6 +108,11 @@
 > **Bem vindo ao meu **Wiki**! Segue abaixo procedimentos relacionados a [ **STORAGE'S-POWERPATH / MULTIPATH** ]**
 
 * **STORAGE - [ POWERPATH ]**
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/%5BPowerpath%5D---Removendo-devices-n%C3%A3o-%5BEncapsulados%5D-e-%5BEncapsulados%5D-%5BASM%5D">[Powerpath] - Removendo devices não [Encapsulados] e [Encapsulados] [ASM] </a>
+</li>
+
+###
 
 * **STORAGE - [ MULTIPATH ]**
 
