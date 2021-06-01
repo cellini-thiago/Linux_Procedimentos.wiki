@@ -93,6 +93,10 @@
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Liste-os-conte%C3%BAdos-de-um-arquivo-.tar.gz">Liste os conteúdos de um arquivo .tar.gz [RHEL7] </a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/How-to-disable-Transparent-Huge-pages-(THP)---%5BRHEL7%5D">How to disable Transparent Huge pages (THP) [RHEL7] </a>
+</li>
+
 
 ###
 
