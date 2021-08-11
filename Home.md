@@ -57,6 +57,11 @@
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Grub-Rhell">Grub Rhell [RHEL6] </a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Grub-RHEL6---How-to-Boot-into-single-user-mode">Grub RHEL6 How to Boot into single user mode [RHEL6] </a>
+</li>
+
+
 ###
 
 * **LINUX RHEL7 - [ LINUX_SERVER ]**
