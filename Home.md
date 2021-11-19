@@ -61,6 +61,10 @@
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Grub-RHEL6---How-to-Boot-into-single-user-mode">Grub RHEL6 How to Boot into single user mode [RHEL6] </a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/THP-RHEL-6-DISABLE">THP-RHEL-6-DISABLE [RHEL6] </a>
+</li>
+
 
 ###
 
