@@ -1,6 +1,6 @@
 ### THP-RHEL-6-DISABLE
 
-* #### VALISAR SE O "THP" ESTA ATIVO:
+* #### VALIDAR SE O "THP" ESTA ATIVO:
 <pre><code># cat /sys/kernel/mm/transparent_hugepage/enabled
 [always] madvise never</code></pre>
 
