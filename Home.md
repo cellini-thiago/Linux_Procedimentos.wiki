@@ -106,6 +106,10 @@
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/How-to-disable-Transparent-Huge-pages-(THP)---%5BRHEL7%5D">How to disable Transparent Huge pages (THP) [RHEL7] </a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Grub-RHEL7-How-to-Boot-into-single-user-mode-%5BRHEL7%5D">Grub RHEL7 How to Boot into single user mode [RHEL7] </a>
+</li>
+
 
 ###
 
