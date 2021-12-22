@@ -31,7 +31,7 @@ USERCTL=no</code></pre>
 
 * **Após incluir configurações no arquivo acima, iniciar a interface de rede secundária**
 
-### OBSERVAÇÃO! NÃO É NECESSÁRIO REINICIAR A INTERFACE DE REDE DOO SERVIDOR.
+### OBSERVAÇÃO! NÃO É NECESSÁRIO REINICIAR A INTERFACE DE REDE DO SERVIDOR.
 
 5. Iniciando a interface de rede secundária:
 <pre><code>[tjcellini@srv-prd-centos-00 /etc/sysconfig/network-scripts]$ sudo ifup ifcfg-ens33:1</code></pre>
