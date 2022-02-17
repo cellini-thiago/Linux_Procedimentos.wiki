@@ -3,6 +3,15 @@
 >
 > **Bem vindo ao meu **Wiki**! Segue abaixo procedimentos relacionados a [ **LINUX** ]**
 
+
+* **LINUX ÚTEIS - [ PROCEDIMENTOS ÚTEIs ]**
+
+<li>
+<a href="">Titulo do procedimento [LINUX]</a>
+</li>
+
+###
+
 * **LINUX RHEL4 - [ LINUX_SERVER ]**
 
 <li>
