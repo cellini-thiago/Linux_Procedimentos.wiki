@@ -119,6 +119,9 @@
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Grub-RHEL7-How-to-Boot-into-single-user-mode-%5BRHEL7%5D">Grub RHEL7 How to Boot into single user mode [RHEL7] </a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Criar-Parti%C3%A7%C3%A3o-LVM-Utilizando-Todo-Espa%C3%A7o-do-Disco">Criar Partição com Todo Espaço do Disco [RHEL7] </a>
+</li>
 
 ###
 
