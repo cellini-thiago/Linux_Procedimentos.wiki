@@ -52,16 +52,29 @@ E alguns outros. O nmon é um utilitário interativo, de fácil utilização, co
 
 **Outras estatísticas importantes podem ser acessadas com o uso das seguintes teclas:**
 
-* j = sistemas de arquivos
-* n = Rede
-* r = Recursos do sistema
-* d = Discos
-* t = Processos principais
-* N = NFS
-* k = kernel
-* V = memória virtual
-* h = informações da ajuda
-* q = sair do utilitário
+* `q`: para parar e sair de Nmon
+
+* `h` : para ver a tela de ajuda
+
+* `c` : ver estatísticas da CPU
+
+* `m` : ver estatísticas de memória
+
+* `d` : veja as estatísticas do disco
+
+* `k` : veja as estatísticas do kernel
+
+* `n` : ver estatísticas de rede
+
+* `N` : ver estatísticas NFS
+
+* `j` : ver estatísticas do sistema de arquivos
+
+* `t` : veja o processo principal
+
+* `V` : ver estatísticas de memória virtual
+
+* `v` : modo detalhado
 
 ### É possível também capturar os dados monitorados e gravá-los em um arquivo, em vez de exibi-los na tela. Para isso usamos os parâmetros a seguir:
 
