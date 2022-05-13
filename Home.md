@@ -123,6 +123,10 @@
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Criar-Parti%C3%A7%C3%A3o-LVM-Utilizando-Todo-Espa%C3%A7o-do-Disco">Criar Partição com Todo Espaço do Disco [RHEL7] </a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Nmon-%E2%80%93-Analisando-e-monitorando-um-sistema-Linux">Nmon – Analisando e monitorando um sistema Linux [RHEL7] </a>
+</li>
+
 ###
 
 * **LINUX RHEL8 - [ LINUX_SERVER ]**
