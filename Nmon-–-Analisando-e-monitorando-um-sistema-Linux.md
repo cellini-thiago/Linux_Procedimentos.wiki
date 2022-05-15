@@ -100,4 +100,8 @@ E alguns outros. O nmon é um utilitário interativo, de fácil utilização, co
 
 [http://www.ibm.com/developerworks/aix/library/au-nmon_analyser/](http://www.ibm.com/developerworks/aix/library/au-nmon_analyser/)
 
+> SITE NMON
+
+[http://nmon.sourceforge.net/pmwiki.php](http://nmon.sourceforge.net/pmwiki.php)
+
 Done!
