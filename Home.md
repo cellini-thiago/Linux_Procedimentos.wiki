@@ -130,6 +130,9 @@
 ###
 
 * **LINUX RHEL8 - [ LINUX_SERVER ]**
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Server-in-Single-User-Mode---Rd.Break">Server in Single User Mode - Rd.Break [RHEL8] </a>
+</li>
 
 ***
 
