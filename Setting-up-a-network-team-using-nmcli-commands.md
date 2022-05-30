@@ -51,12 +51,14 @@ PREFIX4=24
 
 2. Incluir o IP na interface de rede do servidor;
 <pre><code>[root@srv-centos8 network-scripts]# nmcli connection modify enp0s3 +ipv4.addresses 192.168.XX.XX/24</code></pre>
+
 * OBS.: Caso seja necessário adicionar vários IPS no servidor, executar comando abaixo;
 
 <pre><code>[root@srv-centos8 network-scripts]# nmcli connection modify enp0s3 ipv4.addresses "192.168.XX.XX/24,192.168.XX.XX/24,192.168.XX.XX/24,192.168.XX.XX/24"</code></pre>
 
 3. Tornar visível o IP adicionado a interface de rede do servidor;
-<pre><code>[root@srv-centos8 network-scripts]# nmcli connection up enp0s3</code></pre>
+<pre><code>[root@srv-centos8 network-scripts]# nmcli connection up enp0s3
+Connection successfully activated (D-Bus active path: /org/freedesktop/NetworkManager/ActiveConnection/6)</code></pre>
 * OBS.: Comando acima NÃO executa "restart" na interface de rede, pode executa-lo tranquilamente.
 
 4. Valide se IP foi adicionado no servidor;
