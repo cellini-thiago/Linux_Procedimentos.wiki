@@ -138,6 +138,10 @@
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Server-in-Single-User-Mode---rw-init-=-sysroot-bin-sh">Server in Single User Mode rw init = sysroot bin sh [RHEL8] </a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Setting-up-a-network-team-using-nmcli-commands">Setting up a network team using nmcli commands [RHEL8] </a>
+</li>
+
 ***
 
 ### Welcome to the Storage's_Procedimentos wiki!
