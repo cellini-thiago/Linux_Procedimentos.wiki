@@ -2,7 +2,17 @@
 
 * **Validar se existe a estrutura abaixo:**
 <pre><code>ll /usr/sbin/dumpcap&&setcap 'CAP_NET_RAW+eip CAP_NET_ADMIN+eip' /usr/sbin/dumpcap</code></pre>
-#### **CASO NÃO EXISTA O DIRETORIO ACIMA, NÃO HÁ PROBLEMA ALGUM, PROSSEGUIR COM PROCEDIMENTO ABAIXO.**
+#### **CASO NÃO EXISTA O DIRETÓRIO ACIMA, NÃO HÁ PROBLEMA ALGUM, PROSSEGUIR COM PROCEDIMENTO ABAIXO.**
+
+#### **OBS.: ANTES DE SEGUIR COM O PROCEDIMENTO ABAIXO, VALIDE SE O PACKAGE "TCPDUMP" ESTÁ INSTALADO NO(s) SERVIDOR(es)**;
+<pre><code>[root@linux ~]# rpm -qa | grep -i tcpdump
+tcpdump-4.9.3-3.el8.x86_64</code></pre>
+
+* **CASO O "TCPDUMP" NÃO ESTEJA INSTALADO, INSTALAR O MESMO**;
+<pre><code>[root@linux ~]# yum install tcpdump -y</code></pre>
+
+#### POS INSTALAÇÃO DO "TCPDUMP" , SEGUIR COM PASSOS ABAIXO;
+
 <pre><code>egrep "tcpdump|$USER" /etc/passwd
 egrep "tcpdump|$USER" /etc/group
 ll $(which tcpdump)
