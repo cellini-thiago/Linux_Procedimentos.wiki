@@ -48,7 +48,7 @@ drwxr-xr-x 4 root root 83 Out 5 00:48 .
 * VI. Ative o **XCP**:
 <pre><code>[root@scspr1980872003 linux]# ./xcp activate
 XCP <versão>; (c) aaaa NetApp, Inc.;
-XCP ativado</code></pre>
+XCP activated</code></pre>
 
 Done.
 
