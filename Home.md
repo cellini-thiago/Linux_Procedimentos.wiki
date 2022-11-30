@@ -127,6 +127,10 @@
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Nmon-%E2%80%93-Analisando-e-monitorando-um-sistema-Linux">Nmon – Analisando e monitorando um sistema Linux [RHEL7] </a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/NetApp---Instalar-XCP-NFS">NetApp - Instalação - XCP-NFS [RHEL7] </a>
+</li>
+
 ###
 
 * **LINUX RHEL8 - [ LINUX_SERVER ]**
