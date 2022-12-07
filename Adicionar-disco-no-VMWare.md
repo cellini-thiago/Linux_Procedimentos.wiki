@@ -97,13 +97,13 @@ Realize o Login na maquina como root execute os seguintes comandos:
 
 #### Extender a partição com LVM
 
-<pre><code>[tjcellini@archlinux ~]$ lvextend -r -L +[TAMANHO pode usado G|M|K] -n /dev/mapper/+ o nome do LVOL a ser estendido</code></pre>
+<pre><code>[tjcellini@archlinux ~]$ lvextend -r -L +[TAMANHO pode usado G|M|K] -n /dev/mapper/+ o nome do VG-LVOL a ser estendido</code></pre>
 
 #### ATENÇÃO!!!
 
 **Caso queira entregar todo o espaço do VG para o LVOL, executar o seguinte comando:**
 
-<pre><code>[tjcellini@archlinux ~]$ lvextend -r -l +100%FREE -n /dev/mapper/+ o nome do LVOL a ser estendido</code></pre>
+<pre><code>[tjcellini@archlinux ~]$ lvextend -r -l +100%FREE -n /dev/mapper/+ o nome do VG-LVOL a ser estendido</code></pre>
 
 ***
 
