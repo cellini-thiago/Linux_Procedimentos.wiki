@@ -4,7 +4,7 @@
 > **Bem vindo ao meu **Wiki**! Segue abaixo procedimentos relacionados a [ **LINUX** ]**
 
 
-* **LINUX ÚTEIS - [ PROCEDIMENTOS ÚTEIs ]**
+* **LINUX ÚTEIS - [ PROCEDIMENTOS ÚTEIS ]**
 
 <li>
 <a href="">Titulo do procedimento [LINUX]</a>
