@@ -94,6 +94,6 @@ ls: cannot access /dev/sds1: No such file or directory</code></pre>
 [root@HOSTNAME1 tmp]# powermt config
 [root@HOSTNAME1 tmp]# powermt save</code></pre>
 
-#### CASO O SERVIDOR SEJA [SHARED], EXECUTAR PROCEDIMENTO ACIMA EM TODOS OS NÓS.
+#### CASO O SERVIDOR SEJA [CLUSTER], EXECUTAR PROCEDIMENTO ACIMA EM TODOS OS NÓS.
 
 Done!
