@@ -25,3 +25,5 @@
 <pre><code># package-cleanup --oldkernels --count=3</code></pre>
 
 Done.
+
+[https://access.redhat.com/solutions/1227](https://access.redhat.com/solutions/1227)
