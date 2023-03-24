@@ -4,8 +4,6 @@
 * Red Hat Enterprise Linux 5
 * Red Hat Enterprise Linux 6
 * Red Hat Enterprise Linux 7
-* Red Hat Enterprise Linux 8
-* Red Hat Enterprise Linux 9
 
 ### Questão
 * Como posso remover pacotes antigos do kernel de um sistema Red Hat Enterprise Linux?
