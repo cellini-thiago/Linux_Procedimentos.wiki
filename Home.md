@@ -23,7 +23,7 @@
 * **LINUX RHEL5 - [ LINUX_SERVER ]**
 
 <li>
-<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Remover-kernels-antigos-de-um-sistema-Red-Hat-Enterprise-Linux">Remover kernels antigos de um sistema Red Hat Enterprise Linux [RHEL5]</a>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Remover-kernels-antigos-de-um-sistema-Red-Hat-Enterprise-Linux---%5BRHEL5%5D">Remover kernels antigos de um sistema Red Hat Enterprise Linux [RHEL5]</a>
 </li>
 
 ###
