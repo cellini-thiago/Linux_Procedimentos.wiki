@@ -139,6 +139,10 @@
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/NetApp---Instalar-XCP-NFS">NetApp - Instalação - XCP-NFS [RHEL7] </a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Remover-kernels-antigos-de-um-sistema-Red-Hat-Enterprise-Linux---%5BRHEL7%5D">Remover kernels antigos de um sistema Red Hat Enterprise Linux [RHEL7]</a>
+</li>
+
 ###
 
 * **LINUX RHEL8 - [ LINUX_SERVER ]**
