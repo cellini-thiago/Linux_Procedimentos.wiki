@@ -50,3 +50,5 @@ Recomenda-se manter (no mínimo) duas instalações do kernel e dependências as
 * Com essas limitações em mente, o uso dos comandos subjacentes para remover versões do kernel não é recomendado. Os métodos acima baseados incluem salvaguardas baseadas nas limitações acima.rpmyum
 
 Done.
+
+[https://access.redhat.com/solutions/1227](https://access.redhat.com/solutions/1227)
