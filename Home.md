@@ -162,6 +162,14 @@
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Remover-kernels-antigos-de-um-sistema-Red-Hat-Enterprise-Linux---%5BRHEL8%5D">Remover kernels antigos de um sistema Red Hat Enterprise Linux [RHEL8]</a>
 </li>
 
+###
+
+* **LINUX RHEL9 - [ LINUX_SERVER ]**
+
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Remover-kernels-antigos-de-um-sistema-Red-Hat-Enterprise-Linux---%5BRHEL9%5D">Remover kernels antigos de um sistema Red Hat Enterprise Linux [RHEL9]</a>
+</li>
+
 ***
 
 ### Welcome to the Storage's_Procedimentos wiki!
