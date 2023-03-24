@@ -2,15 +2,13 @@
 
 ### Ambiente
 * Red Hat Enterprise Linux 5
-* Red Hat Enterprise Linux 6
-* Red Hat Enterprise Linux 7
 
 ### Questão
 * Como posso remover pacotes antigos do kernel de um sistema Red Hat Enterprise Linux?
 * Dois pacotes de kernel estão aparecendo no meu sistema, como remover o pacote de kernel mais antigo?
 
 ### Resolução
-#### Red Hat Enterprise Linux 5, 6 e 7
+#### Red Hat Enterprise Linux 5
 
 * O comando pode ser usado como mostrado abaixo:package-cleanup
 <pre><code># package-cleanup --oldkernels</code></pre>
