@@ -1,4 +1,4 @@
-* **Usuários não (root) não conseguem pingar**
+### Usuários não (root) não conseguem pingar
 
 ### Environment
 * Red Hat Enterprise Linux **( RHEL ) 8.5** e anterior ( incluindo **RHEL 7, 6, 5** )
