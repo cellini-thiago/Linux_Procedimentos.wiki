@@ -2,13 +2,13 @@
 
 ### Environment
 * Red Hat Enterprise Linux **( RHEL ) 8.5** e anterior ( incluindo **RHEL 7, 6, 5** )
-* ping comando de iputils pacote
+* Pacote do comando ping -->> [**iputils**]
 	
 ### Issue
-* Quando conectado como usuário root, podemos executar o ping comando. Se mudarmos para um usuário ( **comum** ) e executarmos o `ping` comando falha com erro ping: `socket: Operation not permitted.`
+* Quando conectado como usuário root, podemos executar o comando ping. Se mudarmos para um usuário ( **comum** ) e executarmos o comando `ping`, falha com o seguinte erro `ping: socket: Operation not permitted.`
 
 ### Resolution
-* Reinstale o `iputils` pacote:
+* Reinstale o pacote `iputils`:
 
 <pre><code># yum reinstall iputils</code></pre>
 
