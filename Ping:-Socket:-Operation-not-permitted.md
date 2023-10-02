@@ -1,4 +1,3 @@
-## Ping: Socket: Operation not permitted
 * **Usuários não (root) não conseguem pingar**
 
 ### Environment
