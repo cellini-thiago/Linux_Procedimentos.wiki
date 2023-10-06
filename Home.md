@@ -166,6 +166,10 @@
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Remover-kernels-antigos-de-um-sistema-Red-Hat-Enterprise-Linux---%5BRHEL8%5D">Remover kernels antigos de um sistema Red Hat Enterprise Linux [RHEL8]</a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/RESIZE%E2%80%90DISK%E2%80%90BOOT">Resize-Disk-Boot [RHEL8]</a>
+</li>
+
 ###
 
 * **LINUX RHEL9 - [ LINUX_SERVER ]**
