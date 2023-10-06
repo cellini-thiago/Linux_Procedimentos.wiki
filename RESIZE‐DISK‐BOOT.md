@@ -82,3 +82,4 @@ Filesystem               Type  Size  Used Avail Use% Mounted on
 /dev/mapper/rootvg-varlv xfs    50G  4.7G   46G  10% /var</code></pre>
 
 Done!
+Cellini.
