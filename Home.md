@@ -148,6 +148,10 @@
 <a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/Ping:-Socket:-Operation-not-permitted">Ping: Socket: Operation not permitted [RHEL7]</a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Linux_Procedimentos/wiki/PVMOVE%E2%80%90MIGRATE%E2%80%90DISKS%E2%80%90FRAME">Pvmove-Migrate-Disks-Frame [RHEL7]</a>
+</li>
+
 ###
 
 * **LINUX RHEL8 - [ LINUX_SERVER ]**
