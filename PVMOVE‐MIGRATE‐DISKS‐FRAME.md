@@ -1,5 +1,7 @@
 ### PVMOVE-MIGRATE-DISKS-FRAME
 
+> OBS.: Procedimento abaixo serve para qualquer versão do Red-Hat.
+
 1. EXTENDE O VOLUME
 <pre><code>[root@archlinux ~]# vgextend archlinuxvg /dev/sdf1</code></pre>
 
@@ -21,3 +23,4 @@ PARA DISCO DE S.O MELHOR NÃO FAZER, SOMENTE EM DISCO DE DADOS...
 
 DONE! 
 Cellini.
+***
