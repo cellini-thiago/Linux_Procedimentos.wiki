@@ -6,9 +6,8 @@
 
 **4**. No [ **VMWARE** ] Clique em [ **VM** ] no menu da máquina virtual, clique em [ **Guest > Install/Upgrade VMware Tools** ] e clique em [ **OK** ].
 
-OBS.: ANTES DE ATUALIZAR O VMTOOLS, VEJA QUAL VERSÃO QUE O MESMO ESTÁ:
+* OBS.: Antes de atualizar o VMTools, veja qual versão que o mesmo está:
 
-* Verifique para qual versão o VMTools foi atualizado:
 <pre><code># vmtoolsd --version
 VMware Tools daemon, version 9.4.11.42879 (build-2400950)</code></pre>
 
