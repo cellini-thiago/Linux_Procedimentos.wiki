@@ -6,6 +6,12 @@
 
 **4**. No [ **VMWARE** ] Clique em [ **VM** ] no menu da máquina virtual, clique em [ **Guest > Install/Upgrade VMware Tools** ] e clique em [ **OK** ].
 
+OBS.: ANTES DE ATUALIZAR O VMTOOLS, VEJA QUAL VERSÃO QUE O MESMO ESTÁ:
+
+* Verifique para qual versão o VMTools foi atualizado:
+<pre><code> vmware-tools-distrib]# vmtoolsd --version
+VMware Tools daemon, version 9.4.11.42879 (build-2400950)</code></pre>
+
 **5**. Para criar um ponto de montagem, execute:
 
 <pre><code>[root@server_name mnt]# mkdir /mnt/cdrom
@@ -258,6 +264,11 @@ root      1315  6813  0 22:29 pts/1    00:00:00 grep vm
 root      1949     2  0  2018 ?        00:11:43 [vmmemctl]
 root     21330     2  0  2018 ?        00:00:00 [vmw_pvscsi_wq_4]</code></pre>
 * Saida do comando acima mostra que o [ **vmtoolsd** ] esta rodando.
+
+* Verifique para qual versão o VMTools foi atualizado:
+<pre><code> vmware-tools-distrib]# vmtoolsd --version
+VMware Tools daemon, version 10.3.26.1882 (build-22085142)</code></pre>
+
 
 **7**. Desmontar o File System temporario [ **/umount /mnt/cdrom** ]
 * Nesse caso o [ **umount** ] foi realizado automaticamente. 
